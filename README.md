@@ -7,11 +7,11 @@ https://shadow-trace-lilac.vercel.app/
 
 ## 🎥 Demo Video
 
-https://youtu.be/Alw_jawXaWA
+https://youtu.be/QI_ma-7MxKc
 
 ## 💻 Source Code
 
-https://github.com/Anushka-Btech/ShadowTrace
+https://github.com/Anushka-Btech/ShadowTrace-Project.git
 
 ### AI-Powered Intelligence & Investigation Platform
 
